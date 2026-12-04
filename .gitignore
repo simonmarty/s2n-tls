@@ -27,14 +27,13 @@ bin/policy
 util-linux-*
 Python-*
 clang-*
+.cache/clangd/index
 fuzz_dependencies/*
 .vscode/
 .cargo/
 .rustup/
 test-deps/*
 .idea/*
-CMakeCache.txt
-CMakeFiles/*
 .project
 ./codebuild/spec/buildspec_*_batch.yml
 build/
@@ -46,3 +45,18 @@ result-*
 Cargo.lock
 # cppcheck incremental analysis cache
 .cppcheck-build-dir/
+
+# CMake
+CMakeLists.txt.user
+CMakeCache.txt
+CMakeFiles
+CMakeScripts
+Testing
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_CPack_Packages/
+_deps
+CMakeUserPresets.json
